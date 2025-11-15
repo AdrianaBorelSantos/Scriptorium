@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cadastro Scriptorium</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+    <link rel="stylesheet" href="cadastro.css" />
+    <link rel="shortcut icon" href="imagens/favicon.png" type="image/x-icon" />
+    <style>
+        .senha-container {
+            position: relative;
+        }
+
+        .toggle-senha {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <main class="w3-animate-left">
+        <div class="box_cadastro w3-animate-right">
+            <h1>CRIAR CONTA</h1>
+
+            <form method="POST" action="php/cadastro.php" class="w3-container">
+                <label for="nome">Nome Completo</label>
+                <input class="w3-input w3-border" id="nome" type="text" name="nome" required />
+
+                <label for="nascimento">Data de Nascimento</label>
+                <input class="w3-input w3-border" id="nascimento" type="date" name="nascimento" required />
+
+                <label for="email">E-mail</label>
+                <input class="w3-input w3-border" id="email" type="email" name="email" required />
+
+                <label for="senha">Senha (5 dígitos)</label>
+                <div class="senha-container">
+                    <input class="w3-input w3-border" id="senha" type="password" name="senha" required maxlength="5" pattern="\d{5}" title="Digite exatamente 5 dígitos" />
+                    <span class="toggle-senha" onclick="toggleSenha()">👁️</span>
+                </div>
+
+                <button class="w3-button w3-black w3-margin-top" type="submit">Criar Conta</button>
+            </form>
+        </div>
+    </main>
+
+    <script>
+        function toggleSenha() {
+            const senha = document.getElementById("senha");
+            senha.type = senha.type === "password" ? "text" : "password";
+        }
+    </script>
+</body>
+</html>

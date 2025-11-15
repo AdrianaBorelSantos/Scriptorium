@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloock&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(37, 37, 37);
+}
+
+main {
+    width: 1000px;
+    height: 550px;
+    background-color: rgb(113, 129, 129);
+    display: flex;
+    flex-direction: row;
+    border: 1px solid rgb(230, 203, 168);
+    box-shadow: 0px 0px 5px white;
+}
+
+.colunaesquerda {
+    background-image: url(imagens/bk_login.png);
+    width: 20%;
+    height: 100%;
+    padding: 10px 20px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+    color: rgb(88, 88, 88);
+}
+
+.colunaesquerdap {
+    color: rgb(202, 181, 154);
+}
+
+.colunaesquerda img {
+    border:3px dotted rgb(156, 133, 103);
+    border-radius: 65px;
+    box-shadow: 0px 0px 5px rgb(100, 70, 46);
+}
+
+.boxperfil {
+    margin-left: 9px;
+}
+
+.caixabotoes {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+
+.caixabotoes a {
+    width: 100%;
+    text-decoration: none;
+}
+
+.botao {
+    width: 100%;
+    height: 35px;
+    margin: 5px;
+    background-color: rgb(39, 30, 18);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(182, 182, 181);
+    box-shadow: 0px 0px 5px rgb(59, 50, 35);
+}
+
+.botao:hover {
+    width: 100%;
+    height: 35px;
+    margin: 5px;
+    background-color: rgb(65, 50, 30);
+    color: azure;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.botaoselect {
+    width: 100%;
+    height: 35px;
+    margin: 5px;
+    background-color: rgb(39, 30, 18);
+    color: azure;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 5px rgb(59, 50, 35);
+    border-width: 1px; 
+    border-style: solid; 
+    border-image: linear-gradient(to right, rgb(255, 162, 23), rgb(223, 209, 11)) 1;
+}
+
+.colunadireita {
+    background-color: azure;
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.linhasuperior {
+    background-color: rgb(39, 30, 18);
+    width: 100%;
+    height: 10%;
+    padding: 10px;
+    color: azure;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boxpontos {
+    background-color: rgb(206, 186, 164);
+    border-radius: 10px;
+    width: 100px;
+    height: 35px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid rgb(255, 220, 24);
+}
+
+.boxpontos h3 {
+    text-shadow: 0px 0px 5px rgb(44, 27, 20);
+}
+
+.botoesgestao {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.botoesgestao a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+.botaosup {
+    width: 175px;
+    height: 35px;
+    margin: 5px;
+    background-color: rgb(39, 30, 18);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(223, 223, 223);
+    box-shadow: 0px 0px 5px rgb(117, 117, 117);
+}
+
+.botaosup:hover {
+    width: 175px;
+    height: 35px;
+    margin: 5px;
+    background-color: rgb(65, 50, 30);
+    color: azure;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.botaosupselect {
+    width: 175px;
+    height: 35px;
+    margin: 5px;
+    background-color: rgb(39, 30, 18);
+    color: azure;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 5px rgb(59, 50, 35);
+    border-width: 1px; 
+    border-style: solid; 
+    border-image: linear-gradient(to right, rgb(255, 162, 23), rgb(223, 209, 11)) 1;
+}
+
+.tela {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.telasuperior {
+    height: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.telasuperior h2 {
+    color: rgb(54, 42, 26);
+}
+
+.telasuperior a {
+    text-decoration: none;
+}
+
+.telaconteudo {
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+}
+
+.telaconteudo h2 {
+    color: rgb(68, 48, 22);
+}
+
+.acoes {
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+    align-items: center;
+}
+
+input {
+    margin: 10px;
+    background-color: rgb(243, 239, 235);
+    border: 2px solid rgb(59, 50, 35);
+    box-shadow: 0px 0px 2px rgb(104, 88, 61);
+}
+
+button {
+    width: 100px;
+    height: 30px;
+}
+
+.botaovoltar {
+    width: 100px;
+    background-color: rgb(54, 42, 26);
+    color: azure;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(255, 255, 255);
+    box-shadow: 0px 0px 5px rgb(59, 50, 35);
+}
+
+.botaovoltar:hover {
+    width: 100px;
+    background-color: rgb(65, 50, 30);
+    color: azure;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(255, 255, 255);
+    box-shadow: 0px 0px 5px rgb(59, 50, 35);
+}
+
+.acoes button {
+    font-weight: bold;
+}
+.form-remover {
+  display: flex;
+  gap: 10px; /* espaço entre input e botão */
+  align-items: center; /* alinha verticalmente */
+}
+
+.form-remover input {
+  flex: 1; /* input ocupa o máximo possível */
+  padding: 8px;
+  font-size: 16px;
+}
+
+.form-remover button {
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
